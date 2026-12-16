@@ -81,4 +81,8 @@ The centroid `range` rule is a placeholder. It performed poorly against the data
 
 *Multi-Modal Sensor Data for Durian Fruit Maturity Classification and Ripeness Assessment*,
 University of the Philippines Mindanao, [doi:10.5281/zenodo.18603796](https://doi.org/10.5281/zenodo.18603796),
-CC BY 4.0. The data is not included in this repository.
+CC BY 4.0.
+
+`dataset_clean_sound/` is a backup of the 281 iPhone recordings and `metadata.csv` from that dataset, with the audio
+unchanged. The Android recordings are left out: for 105 of the 175 fruit, the same Android recording is saved under
+more than one ripeness label. The firmness table, images and other files are only on Zenodo.
