@@ -1,0 +1,6 @@
+# analysis/ only; use Python 3.12 (TensorFlow has no 3.14 build)
+numpy
+matplotlib
+tensorflow==2.22.0
+scikit-learn==1.10.0
+scipy==1.18.1

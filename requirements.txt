@@ -1,0 +1,5 @@
+# board tools and firmware build; installed by start.py / flash.py
+platformio==6.2.0
+pyserial==3.5
+numpy
+matplotlib

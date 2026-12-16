@@ -1,0 +1,7 @@
+.pio/
+.venv/
+.venv-tools/
+data/
+*.wav
+*.log
+__pycache__/
