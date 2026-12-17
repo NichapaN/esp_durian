@@ -1,0 +1,10 @@
+﻿file,source_file,recorded_at,trim_start_s,trim_end_s,duration_s,sample_rate,device,split_from,pair,knock_times_s,durian_id,ripeness,notes
+durian_001_unripe_sound_0012.mp3,,2026-12-17T13:38:29+07:00,0.0,14.7573,14.7573,48000,MacBook Pro Microphone (Built-in),,,,1,Unripe,
+durian_002_unripe_sound_0013.mp3,,2026-12-17T13:39:44+07:00,0.0,19.5627,19.5627,48000,MacBook Pro Microphone (Built-in),,,,2,Unripe,
+durian_003_unripe_sound_0014.mp3,,2026-12-17T13:40:23+07:00,0.0,17.9467,17.9467,48000,MacBook Pro Microphone (Built-in),,,,3,Unripe,
+durian_004_ripe_sound_0015.mp3,,2026-12-17T13:40:57+07:00,0.0,15.232,15.232,48000,MacBook Pro Microphone (Built-in),,,,4,Ripe,
+durian_005_ripe_sound_0016.mp3,,2026-12-17T13:41:47+07:00,0.0,17.9307,17.9307,48000,MacBook Pro Microphone (Built-in),,,,5,Ripe,
+durian_006_overripe_sound_0017.mp3,,2026-12-17T13:43:31+07:00,0.0,17.2427,17.2427,48000,MacBook Pro Microphone (Built-in),,,,6,Overripe,
+durian_007_overripe_sound_0018.mp3,,2026-12-17T13:44:18+07:00,0.0,14.8587,14.8587,48000,MacBook Pro Microphone (Built-in),,,,7,Overripe,
+durian_008_ripe_sound_0019.mp3,,2026-12-17T13:46:34+07:00,0.0,13.8027,13.8027,48000,MacBook Pro Microphone (Built-in),,,,8,Ripe,
+durian_009_ripe_sound_0020.mp3,,2026-12-17T13:47:05+07:00,0.0,14.4747,14.4747,48000,MacBook Pro Microphone (Built-in),,,,9,Ripe,
